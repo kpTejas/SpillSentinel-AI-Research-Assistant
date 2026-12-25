@@ -1,26 +1,30 @@
-# SpillSentinel AI — Source-Grounded Research Assistant
+﻿# SpillSentinel
 
-## Project Overview
-SpillSentinel AI is a Generative AI research assistant developed using Google NotebookLM as part of the BSERC GenAI Internship Week 1 Project.
+Oil-spill vessel attribution and investigative workspace built with a React + TypeScript + Vite + Leaflet frontend, a Python + FastAPI backend, and shared CaseBundle contracts.
 
-The project helps students and researchers explore satellite-based maritime oil-spill detection, drift analysis, and AIS-based vessel attribution using trusted research sources.
+> **Technical Disclosure:** Current spill detection uses classical image processing (not deep learning). SAR, AIS, and environmental datasets are synthetic/simulated, and marine protected area (MPA) polygons are illustrative demonstration geometries.
 
-## Features
-- Source-grounded question answering with citations
-- Research document summarization
-- Audio and Video Overviews
-- Mind maps, reports, quizzes, and flashcards
-- Infographics and slide decks
-- Multilingual learning support
+## Repository Structure
 
-## Methodology
-The project integrates nine trusted research sources into Google NotebookLM. The assistant was configured and evaluated through source selection, citation verification, research question testing, and educational content generation.
+- `backend/` - FastAPI app (`main.py`), classical/heuristic pipeline modules, synthetic/demonstration data (`data/`), evaluation outputs (`evaluation/segmentation_metrics.csv`, `evaluation/segmentation_comparison.png`), and tests.
+- `frontend/` - React 19, TypeScript, Vite 8, `react-leaflet` / Leaflet UI (`src/App.tsx`, `src/components/`, `src/types/case.ts`).
+- `shared/` - Canonical `case_bundle_schema.json` and schema notes (`README.md`).
 
-## Live Project
-[Open SpillSentinel AI in NotebookLM](https://notebook.google.com/notebook/e65e3cfd-8913-4861-af24-52069a3d73fc)
+## Local Setup
 
-## Technology Used
-Google NotebookLM, Generative AI, source-grounded question answering, and Google Drive.
+### Frontend
+1. `cd frontend`
+2. `npm install`
+3. `npm run lint`
+4. `npm run build`
+5. `npm run dev`
 
-## Project Status
-Completed and demonstrated.
+Vite runs on `http://localhost:5173` and proxies `/api` to `[http://127.0.0.1:8000](http://127.0.0.1:8000)`.
+
+### Backend
+Run FastAPI on `[http://127.0.0.1:8000](http://127.0.0.1:8000)` from `backend/` using your teammate's Python environment (do not commit `backend/.venv/`).
+
+## Documentation
+
+- [Frontend Documentation](./docs/FRONTEND.md)
+- [Shared Schema Reference](./shared/README.md)

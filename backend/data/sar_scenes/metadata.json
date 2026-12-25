@@ -1,0 +1,25 @@
+{
+  "description": "Synthetic calibrated Sentinel-1 C-band SAR scenes for SpillSentinel oil-spill detection pipeline.",
+  "simulation_method": "Gamma-distributed multi-look speckle simulation with capillary wave damping model.",
+  "ground_truth_definition": "Binary ground-truth mask evaluated at Marangoni capillary wave damping half-maximum (FWHM >= 0.50).",
+  "scenes": [
+    {
+      "scene_file": "scene_malacca.png",
+      "gt_mask_file": "scene_malacca_gt_mask.png",
+      "georef_file": "scene_malacca.georef.json",
+      "target_case": "case_1",
+      "type": "synthetic_calibrated",
+      "signal_quality": "high_contrast",
+      "speckle_looks": 4
+    },
+    {
+      "scene_file": "scene_dover.png",
+      "gt_mask_file": "scene_dover_gt_mask.png",
+      "georef_file": "scene_dover.georef.json",
+      "target_case": "case_2",
+      "type": "synthetic_calibrated",
+      "signal_quality": "moderate_contrast_turbulent",
+      "speckle_looks": 2
+    }
+  ]
+}

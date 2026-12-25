@@ -1,0 +1,16 @@
+[
+  {
+    "id": "case_1",
+    "name": "Strait of Malacca - Tanker Transit Anomaly",
+    "description": "Elongated mineral oil slick detected along the eastbound deep water route off Singapore Strait.",
+    "region": "Strait of Malacca",
+    "incident_date": "2024-04-12"
+  },
+  {
+    "id": "case_2",
+    "name": "Dover Strait - Southbound Bunker Discharge",
+    "description": "Probable illegal operational bilge/bunker discharge detected within Dover Strait TSS lane.",
+    "region": "English Channel / Dover",
+    "incident_date": "2024-05-08"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "dataset_description": "Marine Protected Area (MPA) Boundaries for SpillSentinel Maritime Impact Assessment (SIH26143)",
+  "provenance_policy": "Strict distinction between authoritative official gazette boundaries and demonstration proxy polygons.",
+  "default_status": "demonstration",
+  "disclaimer": "Polygons with data_status 'demonstration' are synthetic illustrative spatial boundaries provided for prototype pipeline evaluation and testing of spatial intersection algorithms. They do not represent official, statutory, or legally binding Marine Protected Area boundaries established by maritime or environmental authorities.",
+  "cases": {
+    "case_1": {
+      "region": "Strait of Malacca / Singapore Strait",
+      "file": "demonstration_mpas_case_1.json",
+      "data_status": "demonstration",
+      "reference_sources": [
+        "Singapore National Parks Board (NParks) Sisters' Islands Marine Park public outreach zone",
+        "Ramsar Convention Tanjung Piai Mangrove Reserve metadata"
+      ]
+    },
+    "case_2": {
+      "region": "Dover Strait / English Channel",
+      "file": "demonstration_mpas_case_2.json",
+      "data_status": "demonstration",
+      "reference_sources": [
+        "UK Joint Nature Conservation Committee (JNCC) Dover to Folkestone MCZ fact sheet",
+        "UK Natural England Goodwin Sands MCZ overview"
+      ]
+    }
+  }
+}

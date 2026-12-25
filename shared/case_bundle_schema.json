@@ -1,0 +1,872 @@
+{
+  "$defs": {
+    "AISVesselCandidate": {
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "mmsi": {
+          "title": "Mmsi",
+          "type": "string"
+        },
+        "imo": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Imo"
+        },
+        "vessel_type": {
+          "title": "Vessel Type",
+          "type": "string"
+        },
+        "flag": {
+          "title": "Flag",
+          "type": "string"
+        },
+        "track": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/GeoJSONFeature"
+            },
+            {
+              "$ref": "#/$defs/GeoJSONGeometry"
+            },
+            {
+              "additionalProperties": true,
+              "type": "object"
+            }
+          ],
+          "title": "Track"
+        },
+        "score": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Attribution / proximity preliminary score",
+          "title": "Score"
+        },
+        "rank": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Preliminary rank among candidates",
+          "title": "Rank"
+        },
+        "closest_distance_km": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Closest Distance Km"
+        },
+        "speed_knots": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Speed Knots"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "mmsi",
+        "vessel_type",
+        "flag",
+        "track"
+      ],
+      "title": "AISVesselCandidate",
+      "type": "object"
+    },
+    "CandidateComparison": {
+      "properties": {
+        "candidate_id": {
+          "title": "Candidate Id",
+          "type": "string"
+        },
+        "predicted_polygon": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/GeoJSONFeature"
+            },
+            {
+              "$ref": "#/$defs/GeoJSONGeometry"
+            },
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Predicted Polygon"
+        },
+        "observed_polygon": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/GeoJSONFeature"
+            },
+            {
+              "$ref": "#/$defs/GeoJSONGeometry"
+            },
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Observed Polygon"
+        },
+        "compatibility_score": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Compatibility Score"
+        },
+        "iou": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Iou"
+        },
+        "notes": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Notes"
+        }
+      },
+      "required": [
+        "candidate_id"
+      ],
+      "title": "CandidateComparison",
+      "type": "object"
+    },
+    "CandidatesStage": {
+      "properties": {
+        "stage": {
+          "const": "candidates",
+          "default": "candidates",
+          "title": "Stage",
+          "type": "string"
+        },
+        "vessels": {
+          "items": {
+            "$ref": "#/$defs/AISVesselCandidate"
+          },
+          "title": "Vessels",
+          "type": "array"
+        },
+        "search_radius_km": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Search Radius Km"
+        }
+      },
+      "required": [
+        "vessels"
+      ],
+      "title": "CandidatesStage",
+      "type": "object"
+    },
+    "CaseProvenance": {
+      "description": "Provenance metadata stating whether data in each field group / stage is:\n- 'real': verified historical / sensor data\n- 'sample': real-world structure sampled or clipped for testing\n- 'simplified': reduced complexity representation\n- 'simulated': synthetically generated scenario",
+      "properties": {
+        "detection": {
+          "default": "sample",
+          "enum": [
+            "real",
+            "sample",
+            "simplified",
+            "simulated"
+          ],
+          "title": "Detection",
+          "type": "string"
+        },
+        "origin": {
+          "default": "simulated",
+          "enum": [
+            "real",
+            "sample",
+            "simplified",
+            "simulated"
+          ],
+          "title": "Origin",
+          "type": "string"
+        },
+        "candidates": {
+          "default": "sample",
+          "enum": [
+            "real",
+            "sample",
+            "simplified",
+            "simulated"
+          ],
+          "title": "Candidates",
+          "type": "string"
+        },
+        "counterfactual": {
+          "default": "simplified",
+          "enum": [
+            "real",
+            "sample",
+            "simplified",
+            "simulated"
+          ],
+          "title": "Counterfactual",
+          "type": "string"
+        },
+        "fusion": {
+          "default": "simplified",
+          "enum": [
+            "real",
+            "sample",
+            "simplified",
+            "simulated"
+          ],
+          "title": "Fusion",
+          "type": "string"
+        }
+      },
+      "title": "CaseProvenance",
+      "type": "object"
+    },
+    "CounterfactualStage": {
+      "properties": {
+        "stage": {
+          "const": "counterfactual",
+          "default": "counterfactual",
+          "title": "Stage",
+          "type": "string"
+        },
+        "status": {
+          "default": "placeholder",
+          "title": "Status",
+          "type": "string"
+        },
+        "comparisons": {
+          "anyOf": [
+            {
+              "items": {
+                "$ref": "#/$defs/CandidateComparison"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Comparisons"
+        }
+      },
+      "title": "CounterfactualStage",
+      "type": "object"
+    },
+    "DetectionStage": {
+      "properties": {
+        "stage": {
+          "const": "detection",
+          "default": "detection",
+          "title": "Stage",
+          "type": "string"
+        },
+        "spill_polygon": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/GeoJSONFeature"
+            },
+            {
+              "$ref": "#/$defs/GeoJSONGeometry"
+            },
+            {
+              "additionalProperties": true,
+              "type": "object"
+            }
+          ],
+          "title": "Spill Polygon"
+        },
+        "confidence": {
+          "description": "Confidence value [0.0 - 1.0]",
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Confidence",
+          "type": "number"
+        },
+        "sar_scene": {
+          "$ref": "#/$defs/SARSceneReference"
+        },
+        "characterization": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/SpillCharacterization"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "spill_polygon",
+        "confidence",
+        "sar_scene"
+      ],
+      "title": "DetectionStage",
+      "type": "object"
+    },
+    "FactorEvidence": {
+      "properties": {
+        "factor_name": {
+          "title": "Factor Name",
+          "type": "string"
+        },
+        "weight": {
+          "title": "Weight",
+          "type": "number"
+        },
+        "score": {
+          "title": "Score",
+          "type": "number"
+        },
+        "reasoning": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reasoning"
+        }
+      },
+      "required": [
+        "factor_name",
+        "weight",
+        "score"
+      ],
+      "title": "FactorEvidence",
+      "type": "object"
+    },
+    "FusionStage": {
+      "properties": {
+        "stage": {
+          "const": "fusion",
+          "default": "fusion",
+          "title": "Stage",
+          "type": "string"
+        },
+        "status": {
+          "default": "placeholder",
+          "title": "Status",
+          "type": "string"
+        },
+        "ranked_attributions": {
+          "anyOf": [
+            {
+              "items": {
+                "$ref": "#/$defs/RankedAttribution"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Ranked Attributions"
+        }
+      },
+      "title": "FusionStage",
+      "type": "object"
+    },
+    "GeoJSONFeature": {
+      "properties": {
+        "type": {
+          "const": "Feature",
+          "default": "Feature",
+          "title": "Type",
+          "type": "string"
+        },
+        "geometry": {
+          "$ref": "#/$defs/GeoJSONGeometry"
+        },
+        "properties": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Properties"
+        }
+      },
+      "required": [
+        "geometry"
+      ],
+      "title": "GeoJSONFeature",
+      "type": "object"
+    },
+    "GeoJSONFeatureCollection": {
+      "properties": {
+        "type": {
+          "const": "FeatureCollection",
+          "default": "FeatureCollection",
+          "title": "Type",
+          "type": "string"
+        },
+        "features": {
+          "items": {
+            "$ref": "#/$defs/GeoJSONFeature"
+          },
+          "title": "Features",
+          "type": "array"
+        }
+      },
+      "required": [
+        "features"
+      ],
+      "title": "GeoJSONFeatureCollection",
+      "type": "object"
+    },
+    "GeoJSONGeometry": {
+      "properties": {
+        "type": {
+          "title": "Type",
+          "type": "string"
+        },
+        "coordinates": {
+          "title": "Coordinates"
+        }
+      },
+      "required": [
+        "type",
+        "coordinates"
+      ],
+      "title": "GeoJSONGeometry",
+      "type": "object"
+    },
+    "OriginStage": {
+      "properties": {
+        "stage": {
+          "const": "origin",
+          "default": "origin",
+          "title": "Stage",
+          "type": "string"
+        },
+        "heatmap": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/GeoJSONFeatureCollection"
+            },
+            {
+              "additionalProperties": true,
+              "type": "object"
+            }
+          ],
+          "title": "Heatmap"
+        },
+        "release_time_window": {
+          "$ref": "#/$defs/TimeWindow"
+        },
+        "lookback_hours_simulated": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": 18.0,
+          "description": "Total duration backtracked in hours",
+          "title": "Lookback Hours Simulated"
+        },
+        "particles_simulated": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": 300,
+          "description": "Number of Lagrangian particles used in Monte Carlo simulation",
+          "title": "Particles Simulated"
+        },
+        "estimated_release_peak": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Timestamp corresponding to the highest spatial concentration of backtracked particles",
+          "title": "Estimated Release Peak"
+        },
+        "methodology": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Methodology"
+        }
+      },
+      "required": [
+        "heatmap",
+        "release_time_window"
+      ],
+      "title": "OriginStage",
+      "type": "object"
+    },
+    "RankedAttribution": {
+      "properties": {
+        "candidate_id": {
+          "title": "Candidate Id",
+          "type": "string"
+        },
+        "vessel_name": {
+          "title": "Vessel Name",
+          "type": "string"
+        },
+        "overall_confidence": {
+          "title": "Overall Confidence",
+          "type": "number"
+        },
+        "rank": {
+          "title": "Rank",
+          "type": "integer"
+        },
+        "evidence": {
+          "anyOf": [
+            {
+              "items": {
+                "$ref": "#/$defs/FactorEvidence"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Evidence"
+        }
+      },
+      "required": [
+        "candidate_id",
+        "vessel_name",
+        "overall_confidence",
+        "rank"
+      ],
+      "title": "RankedAttribution",
+      "type": "object"
+    },
+    "SARSceneReference": {
+      "properties": {
+        "scene_id": {
+          "title": "Scene Id",
+          "type": "string"
+        },
+        "satellite": {
+          "default": "Sentinel-1A",
+          "title": "Satellite",
+          "type": "string"
+        },
+        "sensor_mode": {
+          "default": "IW",
+          "title": "Sensor Mode",
+          "type": "string"
+        },
+        "polarisation": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": "VV+VH",
+          "title": "Polarisation"
+        },
+        "acquisition_time": {
+          "title": "Acquisition Time",
+          "type": "string"
+        },
+        "resolution_m": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": 10.0,
+          "title": "Resolution M"
+        }
+      },
+      "required": [
+        "scene_id",
+        "acquisition_time"
+      ],
+      "title": "SARSceneReference",
+      "type": "object"
+    },
+    "SpillCharacterization": {
+      "properties": {
+        "area_km2": {
+          "description": "Geodesic surface area in square kilometers via equal-area UTM projection",
+          "title": "Area Km2",
+          "type": "number"
+        },
+        "perimeter_km": {
+          "description": "Geodesic perimeter in kilometers",
+          "title": "Perimeter Km",
+          "type": "number"
+        },
+        "centroid": {
+          "description": "[longitude, latitude] geographic centroid",
+          "items": {
+            "type": "number"
+          },
+          "title": "Centroid",
+          "type": "array"
+        },
+        "major_axis_length_km": {
+          "description": "Length of major axis from minimum rotated bounding box in kilometers",
+          "title": "Major Axis Length Km",
+          "type": "number"
+        },
+        "minor_axis_length_km": {
+          "description": "Length of minor axis from minimum rotated bounding box in kilometers",
+          "title": "Minor Axis Length Km",
+          "type": "number"
+        },
+        "elongation_ratio": {
+          "description": "Ratio of major axis to minor axis length",
+          "title": "Elongation Ratio",
+          "type": "number"
+        },
+        "orientation_deg": {
+          "description": "Compass bearing in degrees [0, 180) of the major axis",
+          "title": "Orientation Deg",
+          "type": "number"
+        },
+        "estimated_thickness_class": {
+          "description": "Oil thickness category derived from SAR backscatter damping",
+          "enum": [
+            "sheen",
+            "thin_film",
+            "moderate",
+            "thick"
+          ],
+          "title": "Estimated Thickness Class",
+          "type": "string"
+        },
+        "estimated_volume_range_m3": {
+          "$ref": "#/$defs/VolumeRangeM3",
+          "description": "Estimated discharge volume range in cubic meters"
+        }
+      },
+      "required": [
+        "area_km2",
+        "perimeter_km",
+        "centroid",
+        "major_axis_length_km",
+        "minor_axis_length_km",
+        "elongation_ratio",
+        "orientation_deg",
+        "estimated_thickness_class",
+        "estimated_volume_range_m3"
+      ],
+      "title": "SpillCharacterization",
+      "type": "object"
+    },
+    "TimeWindow": {
+      "properties": {
+        "start": {
+          "title": "Start",
+          "type": "string"
+        },
+        "end": {
+          "title": "End",
+          "type": "string"
+        },
+        "confidence_note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Temporal confidence assessment for the estimated release window",
+          "title": "Confidence Note"
+        }
+      },
+      "required": [
+        "start",
+        "end"
+      ],
+      "title": "TimeWindow",
+      "type": "object"
+    },
+    "VolumeRangeM3": {
+      "properties": {
+        "min": {
+          "description": "Lower bound estimated volume in cubic meters",
+          "title": "Min",
+          "type": "number"
+        },
+        "max": {
+          "description": "Upper bound estimated volume in cubic meters",
+          "title": "Max",
+          "type": "number"
+        },
+        "unit": {
+          "default": "m3",
+          "title": "Unit",
+          "type": "string"
+        },
+        "basis": {
+          "default": "Bonn Agreement Oil Appearance Code ranges (BAOAC)",
+          "title": "Basis",
+          "type": "string"
+        }
+      },
+      "required": [
+        "min",
+        "max"
+      ],
+      "title": "VolumeRangeM3",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "case_id": {
+      "title": "Case Id",
+      "type": "string"
+    },
+    "name": {
+      "title": "Name",
+      "type": "string"
+    },
+    "description": {
+      "title": "Description",
+      "type": "string"
+    },
+    "created_at": {
+      "title": "Created At",
+      "type": "string"
+    },
+    "provenance": {
+      "$ref": "#/$defs/CaseProvenance"
+    },
+    "detection": {
+      "$ref": "#/$defs/DetectionStage"
+    },
+    "origin": {
+      "$ref": "#/$defs/OriginStage"
+    },
+    "candidates": {
+      "$ref": "#/$defs/CandidatesStage"
+    },
+    "counterfactual": {
+      "$ref": "#/$defs/CounterfactualStage"
+    },
+    "fusion": {
+      "$ref": "#/$defs/FusionStage"
+    }
+  },
+  "required": [
+    "case_id",
+    "name",
+    "description",
+    "created_at",
+    "provenance",
+    "detection",
+    "origin",
+    "candidates"
+  ],
+  "title": "CaseBundle",
+  "type": "object"
+}

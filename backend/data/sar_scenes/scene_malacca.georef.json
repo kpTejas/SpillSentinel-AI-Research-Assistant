@@ -1,0 +1,21 @@
+{
+  "scene_id": "S1A_IW_GRDH_1SDV_20240412T224510_053401_0678AB_D83F",
+  "case_id": "case_1",
+  "region_name": "Strait of Malacca (Singapore TSS)",
+  "raster_file": "scene_malacca.png",
+  "gt_mask_file": "scene_malacca_gt_mask.png",
+  "raster_width": 600,
+  "raster_height": 500,
+  "crs": "EPSG:4326",
+  "bbox": [
+    103.77,
+    1.17,
+    103.89,
+    1.26
+  ],
+  "satellite": "Sentinel-1A",
+  "sensor_mode": "IW",
+  "polarisation": "VV+VH",
+  "resolution_m": 10.0,
+  "acquisition_time": "2024-04-12T22:45:10Z"
+}

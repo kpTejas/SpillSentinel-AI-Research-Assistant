@@ -1,0 +1,83 @@
+{
+  "type": "FeatureCollection",
+  "case_id": "case_1",
+  "region": "Strait of Malacca / Singapore Strait",
+  "data_status": "demonstration",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "DEMO-MPA-SG-01",
+        "name": "Sisters' Islands Marine Park (Demonstration)",
+        "designation": "Marine Park (Demonstration)",
+        "data_status": "demonstration",
+        "source": "Synthesized demonstration boundary based on public park coordinates",
+        "retrieval_date": "2026-10-27",
+        "primary_habitats": ["Coral Reefs", "Sandy Shores", "Seagrass Beds"],
+        "governing_body": "NParks (Demonstration Context)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [103.825, 1.205],
+            [103.870, 1.205],
+            [103.870, 1.228],
+            [103.825, 1.228],
+            [103.825, 1.205]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "DEMO-MPA-SG-02",
+        "name": "Pulau Semakau Ecological Reserve (Demonstration)",
+        "designation": "Intertidal & Mangrove Sanctuary (Demonstration)",
+        "data_status": "demonstration",
+        "source": "Synthesized demonstration boundary based on island coordinates",
+        "retrieval_date": "2026-10-27",
+        "primary_habitats": ["Mangroves", "Intertidal Mudflats", "Fringing Reefs"],
+        "governing_body": "National Environment Agency (Demonstration Context)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [103.750, 1.185],
+            [103.785, 1.185],
+            [103.785, 1.210],
+            [103.750, 1.210],
+            [103.750, 1.185]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "DEMO-MPA-SG-03",
+        "name": "Southern Islands Eastern Conservation Buffer (Demonstration)",
+        "designation": "Special Marine Management Area (Demonstration)",
+        "data_status": "demonstration",
+        "source": "Synthesized demonstration boundary representing downstream marine corridor",
+        "retrieval_date": "2026-10-27",
+        "primary_habitats": ["Subtidal Benthic Habitat", "Pelagic Fish Nursery"],
+        "governing_body": "Maritime Environmental Bureau (Demonstration Context)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [103.875, 1.210],
+            [103.935, 1.210],
+            [103.935, 1.235],
+            [103.875, 1.235],
+            [103.875, 1.210]
+          ]
+        ]
+      }
+    }
+  ]
+}
