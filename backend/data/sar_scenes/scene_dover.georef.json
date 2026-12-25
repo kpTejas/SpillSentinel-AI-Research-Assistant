@@ -1,0 +1,21 @@
+{
+  "scene_id": "S1B_IW_GRDH_1SDV_20240508T061422_042890_0512CF_B14E",
+  "case_id": "case_2",
+  "region_name": "Dover Strait (English Channel TSS)",
+  "raster_file": "scene_dover.png",
+  "gt_mask_file": "scene_dover_gt_mask.png",
+  "raster_width": 600,
+  "raster_height": 500,
+  "crs": "EPSG:4326",
+  "bbox": [
+    1.34,
+    51.02,
+    1.48,
+    51.13
+  ],
+  "satellite": "Sentinel-1B",
+  "sensor_mode": "IW",
+  "polarisation": "VV",
+  "resolution_m": 10.0,
+  "acquisition_time": "2024-05-08T06:14:22Z"
+}

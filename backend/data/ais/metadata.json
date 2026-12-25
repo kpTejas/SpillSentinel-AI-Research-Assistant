@@ -1,0 +1,17 @@
+{
+  "description": "Simulated AIS historical vessel tracking data for SpillSentinel attribution testing",
+  "coordinate_system": "WGS84 (EPSG:4326)",
+  "provenance": "simulated",
+  "cases": {
+    "case_1": {
+      "scene": "Strait of Malacca",
+      "file": "ais_case_1.json",
+      "vessel_count": 8
+    },
+    "case_2": {
+      "scene": "Strait of Dover",
+      "file": "ais_case_2.json",
+      "vessel_count": 8
+    }
+  }
+}

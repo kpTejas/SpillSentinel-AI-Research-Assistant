@@ -1,0 +1,343 @@
+[
+  {
+    "id": "vessel_sg_01",
+    "name": "PACIFIC HORIZON",
+    "mmsi": "563124000",
+    "imo": "9345678",
+    "vessel_type": "Crude Oil Tanker",
+    "flag": "Singapore",
+    "length_m": 244,
+    "width_m": 42,
+    "pings": [
+      {
+        "timestamp": "2024-04-12T11:30:00Z",
+        "lon": 103.6,
+        "lat": 1.185,
+        "sog": 12.0,
+        "cog": 78.0
+      },
+      {
+        "timestamp": "2024-04-12T12:00:00Z",
+        "lon": 103.635,
+        "lat": 1.192,
+        "sog": 12.0,
+        "cog": 78.5
+      },
+      {
+        "timestamp": "2024-04-12T12:30:00Z",
+        "lon": 103.67,
+        "lat": 1.199,
+        "sog": 11.8,
+        "cog": 79.0
+      },
+      {
+        "timestamp": "2024-04-12T13:00:00Z",
+        "lon": 103.705,
+        "lat": 1.206,
+        "sog": 11.5,
+        "cog": 79.0
+      },
+      {
+        "timestamp": "2024-04-12T14:05:00Z",
+        "lon": 103.742,
+        "lat": 1.2145,
+        "sog": 8.8,
+        "cog": 78.8
+      },
+      {
+        "timestamp": "2024-04-12T14:35:00Z",
+        "lon": 103.778,
+        "lat": 1.221,
+        "sog": 11.6,
+        "cog": 78.5
+      },
+      {
+        "timestamp": "2024-04-12T15:05:00Z",
+        "lon": 103.815,
+        "lat": 1.2275,
+        "sog": 12.1,
+        "cog": 78.0
+      },
+      {
+        "timestamp": "2024-04-12T15:35:00Z",
+        "lon": 103.851,
+        "lat": 1.2335,
+        "sog": 12.0,
+        "cog": 78.0
+      },
+      {
+        "timestamp": "2024-04-12T16:05:00Z",
+        "lon": 103.886,
+        "lat": 1.239,
+        "sog": 12.0,
+        "cog": 78.0
+      }
+    ]
+  },
+  {
+    "id": "vessel_sg_02",
+    "name": "MT BINTAN STAR",
+    "mmsi": "563987110",
+    "imo": "9456781",
+    "vessel_type": "Product Tanker",
+    "flag": "Indonesia",
+    "length_m": 180,
+    "width_m": 32,
+    "pings": [
+      {
+        "timestamp": "2024-04-12T18:30:00Z",
+        "lon": 103.65,
+        "lat": 1.195,
+        "sog": 11.0,
+        "cog": 78.0
+      },
+      {
+        "timestamp": "2024-04-12T19:00:00Z",
+        "lon": 103.685,
+        "lat": 1.202,
+        "sog": 11.0,
+        "cog": 78.0
+      },
+      {
+        "timestamp": "2024-04-12T19:30:00Z",
+        "lon": 103.72,
+        "lat": 1.21,
+        "sog": 11.0,
+        "cog": 78.0
+      },
+      {
+        "timestamp": "2024-04-12T20:00:00Z",
+        "lon": 103.755,
+        "lat": 1.217,
+        "sog": 11.0,
+        "cog": 78.0
+      },
+      {
+        "timestamp": "2024-04-12T20:30:00Z",
+        "lon": 103.79,
+        "lat": 1.224,
+        "sog": 11.0,
+        "cog": 78.0
+      }
+    ]
+  },
+  {
+    "id": "vessel_sg_03",
+    "name": "EVER FORTUNE",
+    "mmsi": "352110000",
+    "imo": "9789123",
+    "vessel_type": "Container Ship",
+    "flag": "Panama",
+    "length_m": 335,
+    "width_m": 48,
+    "pings": [
+      {
+        "timestamp": "2024-04-12T12:45:00Z",
+        "lon": 103.62,
+        "lat": 1.1,
+        "sog": 18.2,
+        "cog": 84.0
+      },
+      {
+        "timestamp": "2024-04-12T13:15:00Z",
+        "lon": 103.67,
+        "lat": 1.1025,
+        "sog": 18.0,
+        "cog": 84.5
+      },
+      {
+        "timestamp": "2024-04-12T13:45:00Z",
+        "lon": 103.72,
+        "lat": 1.105,
+        "sog": 18.0,
+        "cog": 85.0
+      },
+      {
+        "timestamp": "2024-04-12T14:15:00Z",
+        "lon": 103.77,
+        "lat": 1.1075,
+        "sog": 18.1,
+        "cog": 85.0
+      }
+    ]
+  },
+  {
+    "id": "vessel_sg_04",
+    "name": "CHEM TRANSPORTER",
+    "mmsi": "636014321",
+    "imo": "9234567",
+    "vessel_type": "Chemical Tanker",
+    "flag": "Liberia",
+    "length_m": 160,
+    "width_m": 27,
+    "pings": [
+      {
+        "timestamp": "2024-04-12T13:45:00Z",
+        "lon": 103.79,
+        "lat": 1.242,
+        "sog": 13.0,
+        "cog": 258.0
+      },
+      {
+        "timestamp": "2024-04-12T14:15:00Z",
+        "lon": 103.755,
+        "lat": 1.236,
+        "sog": 13.0,
+        "cog": 258.0
+      },
+      {
+        "timestamp": "2024-04-12T14:45:00Z",
+        "lon": 103.72,
+        "lat": 1.23,
+        "sog": 13.0,
+        "cog": 258.0
+      },
+      {
+        "timestamp": "2024-04-12T15:15:00Z",
+        "lon": 103.685,
+        "lat": 1.224,
+        "sog": 13.0,
+        "cog": 258.0
+      }
+    ]
+  },
+  {
+    "id": "vessel_sg_05",
+    "name": "MAERSK TULIP",
+    "mmsi": "219001234",
+    "imo": "9554321",
+    "vessel_type": "Container Ship",
+    "flag": "Denmark",
+    "length_m": 300,
+    "width_m": 42,
+    "pings": [
+      {
+        "timestamp": "2024-04-12T11:45:00Z",
+        "lon": 103.64,
+        "lat": 1.23,
+        "sog": 19.5,
+        "cog": 80.0
+      },
+      {
+        "timestamp": "2024-04-12T12:15:00Z",
+        "lon": 103.722,
+        "lat": 1.235,
+        "sog": 19.6,
+        "cog": 80.0
+      },
+      {
+        "timestamp": "2024-04-12T12:45:00Z",
+        "lon": 103.804,
+        "lat": 1.241,
+        "sog": 19.4,
+        "cog": 80.5
+      },
+      {
+        "timestamp": "2024-04-12T13:15:00Z",
+        "lon": 103.886,
+        "lat": 1.246,
+        "sog": 19.5,
+        "cog": 80.0
+      }
+    ]
+  },
+  {
+    "id": "vessel_sg_06",
+    "name": "ASIAN EMPEROR",
+    "mmsi": "564112233",
+    "imo": "9123456",
+    "vessel_type": "Bulk Carrier",
+    "flag": "Singapore",
+    "length_m": 225,
+    "width_m": 32,
+    "pings": [
+      {
+        "timestamp": "2024-04-12T11:30:00Z",
+        "lon": 103.645,
+        "lat": 1.255,
+        "sog": 0.1,
+        "cog": 45.0
+      },
+      {
+        "timestamp": "2024-04-12T13:30:00Z",
+        "lon": 103.6452,
+        "lat": 1.2551,
+        "sog": 0.1,
+        "cog": 42.0
+      },
+      {
+        "timestamp": "2024-04-12T15:30:00Z",
+        "lon": 103.6449,
+        "lat": 1.2549,
+        "sog": 0.1,
+        "cog": 48.0
+      }
+    ]
+  },
+  {
+    "id": "vessel_sg_07",
+    "name": "KOTA RAJA",
+    "mmsi": "565443322",
+    "imo": "9332111",
+    "vessel_type": "General Cargo",
+    "flag": "Singapore",
+    "length_m": 140,
+    "width_m": 22,
+    "pings": [
+      {
+        "timestamp": "2024-04-12T12:30:00Z",
+        "lon": 103.89,
+        "lat": 1.05,
+        "sog": 9.5,
+        "cog": 140.0
+      },
+      {
+        "timestamp": "2024-04-12T13:30:00Z",
+        "lon": 103.905,
+        "lat": 1.03,
+        "sog": 9.5,
+        "cog": 140.0
+      },
+      {
+        "timestamp": "2024-04-12T14:30:00Z",
+        "lon": 103.92,
+        "lat": 1.01,
+        "sog": 9.5,
+        "cog": 140.0
+      }
+    ]
+  },
+  {
+    "id": "vessel_sg_08",
+    "name": "SINGAPORE VOYAGER",
+    "mmsi": "563009988",
+    "imo": "9665544",
+    "vessel_type": "LPG Tanker",
+    "flag": "Singapore",
+    "length_m": 200,
+    "width_m": 30,
+    "pings": [
+      {
+        "timestamp": "2024-04-12T23:00:00Z",
+        "lon": 103.65,
+        "lat": 1.195,
+        "sog": 14.0,
+        "cog": 78.0
+      },
+      {
+        "timestamp": "2024-04-12T23:30:00Z",
+        "lon": 103.715,
+        "lat": 1.208,
+        "sog": 14.0,
+        "cog": 78.0
+      },
+      {
+        "timestamp": "2024-04-13T00:00:00Z",
+        "lon": 103.78,
+        "lat": 1.221,
+        "sog": 14.0,
+        "cog": 78.0
+      }
+    ]
+  }
+]

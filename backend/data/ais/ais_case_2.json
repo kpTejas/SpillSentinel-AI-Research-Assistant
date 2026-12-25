@@ -1,0 +1,315 @@
+[
+  {
+    "id": "vessel_dov_01",
+    "name": "NORDIC VOYAGER",
+    "mmsi": "257112000",
+    "imo": "9512345",
+    "vessel_type": "Crude Oil Tanker",
+    "flag": "Norway",
+    "length_m": 250,
+    "width_m": 44,
+    "pings": [
+      {
+        "timestamp": "2024-05-07T21:30:00Z",
+        "lon": 1.2,
+        "lat": 50.96,
+        "sog": 12.5,
+        "cog": 56.5
+      },
+      {
+        "timestamp": "2024-05-07T22:00:00Z",
+        "lon": 1.24,
+        "lat": 50.985,
+        "sog": 12.2,
+        "cog": 56.8
+      },
+      {
+        "timestamp": "2024-05-07T22:30:00Z",
+        "lon": 1.28,
+        "lat": 51.01,
+        "sog": 12.0,
+        "cog": 57.0
+      },
+      {
+        "timestamp": "2024-05-07T23:35:00Z",
+        "lon": 1.345,
+        "lat": 51.0475,
+        "sog": 8.2,
+        "cog": 56.5
+      },
+      {
+        "timestamp": "2024-05-08T00:05:00Z",
+        "lon": 1.39,
+        "lat": 51.074,
+        "sog": 12.0,
+        "cog": 56.8
+      },
+      {
+        "timestamp": "2024-05-08T00:35:00Z",
+        "lon": 1.435,
+        "lat": 51.1,
+        "sog": 12.3,
+        "cog": 57.0
+      },
+      {
+        "timestamp": "2024-05-08T01:05:00Z",
+        "lon": 1.48,
+        "lat": 51.125,
+        "sog": 12.5,
+        "cog": 56.5
+      }
+    ]
+  },
+  {
+    "id": "vessel_dov_02",
+    "name": "GLOBAL TRADER",
+    "mmsi": "636015789",
+    "imo": "9623881",
+    "vessel_type": "Bulk Carrier",
+    "flag": "Liberia",
+    "length_m": 190,
+    "width_m": 32,
+    "pings": [
+      {
+        "timestamp": "2024-05-08T02:00:00Z",
+        "lon": 1.24,
+        "lat": 50.985,
+        "sog": 10.5,
+        "cog": 57.0
+      },
+      {
+        "timestamp": "2024-05-08T02:30:00Z",
+        "lon": 1.28,
+        "lat": 51.01,
+        "sog": 10.5,
+        "cog": 57.0
+      },
+      {
+        "timestamp": "2024-05-08T03:00:00Z",
+        "lon": 1.325,
+        "lat": 51.0365,
+        "sog": 10.5,
+        "cog": 57.0
+      },
+      {
+        "timestamp": "2024-05-08T03:30:00Z",
+        "lon": 1.37,
+        "lat": 51.062,
+        "sog": 10.5,
+        "cog": 57.0
+      }
+    ]
+  },
+  {
+    "id": "vessel_dov_03",
+    "name": "SEASPAN ROTTERDAM",
+    "mmsi": "477123456",
+    "imo": "9811223",
+    "vessel_type": "Container Ship",
+    "flag": "Hong Kong",
+    "length_m": 365,
+    "width_m": 51,
+    "pings": [
+      {
+        "timestamp": "2024-05-07T22:15:00Z",
+        "lon": 1.42,
+        "lat": 50.88,
+        "sog": 17.5,
+        "cog": 60.0
+      },
+      {
+        "timestamp": "2024-05-07T22:45:00Z",
+        "lon": 1.47,
+        "lat": 50.905,
+        "sog": 17.5,
+        "cog": 60.0
+      },
+      {
+        "timestamp": "2024-05-07T23:15:00Z",
+        "lon": 1.52,
+        "lat": 50.93,
+        "sog": 17.5,
+        "cog": 60.0
+      },
+      {
+        "timestamp": "2024-05-07T23:45:00Z",
+        "lon": 1.57,
+        "lat": 50.955,
+        "sog": 17.5,
+        "cog": 60.0
+      }
+    ]
+  },
+  {
+    "id": "vessel_dov_04",
+    "name": "CELTIC SEA",
+    "mmsi": "235099881",
+    "imo": "9348876",
+    "vessel_type": "Chemical Tanker",
+    "flag": "United Kingdom",
+    "length_m": 145,
+    "width_m": 24,
+    "pings": [
+      {
+        "timestamp": "2024-05-07T21:15:00Z",
+        "lon": 1.39,
+        "lat": 51.075,
+        "sog": 11.5,
+        "cog": 236.0
+      },
+      {
+        "timestamp": "2024-05-07T21:45:00Z",
+        "lon": 1.355,
+        "lat": 51.054,
+        "sog": 11.5,
+        "cog": 236.0
+      },
+      {
+        "timestamp": "2024-05-07T22:15:00Z",
+        "lon": 1.32,
+        "lat": 51.033,
+        "sog": 11.5,
+        "cog": 236.0
+      },
+      {
+        "timestamp": "2024-05-07T22:45:00Z",
+        "lon": 1.285,
+        "lat": 51.011,
+        "sog": 11.5,
+        "cog": 236.0
+      }
+    ]
+  },
+  {
+    "id": "vessel_dov_05",
+    "name": "PRIDE OF KENT",
+    "mmsi": "232001122",
+    "imo": "9015266",
+    "vessel_type": "Ro-Ro Passenger",
+    "flag": "United Kingdom",
+    "length_m": 179,
+    "width_m": 28,
+    "pings": [
+      {
+        "timestamp": "2024-05-07T22:00:00Z",
+        "lon": 1.34,
+        "lat": 51.1,
+        "sog": 18.0,
+        "cog": 138.0
+      },
+      {
+        "timestamp": "2024-05-07T22:30:00Z",
+        "lon": 1.38,
+        "lat": 51.045,
+        "sog": 18.0,
+        "cog": 138.0
+      },
+      {
+        "timestamp": "2024-05-07T23:00:00Z",
+        "lon": 1.42,
+        "lat": 50.99,
+        "sog": 18.0,
+        "cog": 138.0
+      }
+    ]
+  },
+  {
+    "id": "vessel_dov_06",
+    "name": "ATLANTIC SPIRIT",
+    "mmsi": "244123000",
+    "imo": "9443322",
+    "vessel_type": "Bulk Carrier",
+    "flag": "Netherlands",
+    "length_m": 225,
+    "width_m": 32,
+    "pings": [
+      {
+        "timestamp": "2024-05-07T21:00:00Z",
+        "lon": 1.41,
+        "lat": 51.19,
+        "sog": 0.1,
+        "cog": 10.0
+      },
+      {
+        "timestamp": "2024-05-07T23:00:00Z",
+        "lon": 1.4102,
+        "lat": 51.1901,
+        "sog": 0.1,
+        "cog": 12.0
+      },
+      {
+        "timestamp": "2024-05-08T01:00:00Z",
+        "lon": 1.4098,
+        "lat": 51.1899,
+        "sog": 0.1,
+        "cog": 8.0
+      }
+    ]
+  },
+  {
+    "id": "vessel_dov_07",
+    "name": "ANTWERPEN EXPRESS",
+    "mmsi": "211334455",
+    "imo": "9223344",
+    "vessel_type": "Container Ship",
+    "flag": "Germany",
+    "length_m": 366,
+    "width_m": 48,
+    "pings": [
+      {
+        "timestamp": "2024-05-07T22:00:00Z",
+        "lon": 1.65,
+        "lat": 51.18,
+        "sog": 19.0,
+        "cog": 45.0
+      },
+      {
+        "timestamp": "2024-05-07T23:00:00Z",
+        "lon": 1.7,
+        "lat": 51.215,
+        "sog": 19.0,
+        "cog": 45.0
+      },
+      {
+        "timestamp": "2024-05-08T00:00:00Z",
+        "lon": 1.75,
+        "lat": 51.25,
+        "sog": 19.0,
+        "cog": 45.0
+      }
+    ]
+  },
+  {
+    "id": "vessel_dov_08",
+    "name": "NORTH SEA GAS",
+    "mmsi": "258998877",
+    "imo": "9776655",
+    "vessel_type": "LPG Tanker",
+    "flag": "Norway",
+    "length_m": 180,
+    "width_m": 28,
+    "pings": [
+      {
+        "timestamp": "2024-05-08T07:00:00Z",
+        "lon": 1.25,
+        "lat": 50.99,
+        "sog": 13.5,
+        "cog": 57.0
+      },
+      {
+        "timestamp": "2024-05-08T07:30:00Z",
+        "lon": 1.295,
+        "lat": 51.018,
+        "sog": 13.5,
+        "cog": 57.0
+      },
+      {
+        "timestamp": "2024-05-08T08:00:00Z",
+        "lon": 1.34,
+        "lat": 51.045,
+        "sog": 13.5,
+        "cog": 57.0
+      }
+    ]
+  }
+]

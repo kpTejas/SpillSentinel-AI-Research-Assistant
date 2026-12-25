@@ -1,0 +1,26 @@
+{
+  "description": "Synthetic gridded oceanographic forcing fields for SpillSentinel Phase 4 drift engine.",
+  "wind_drift_factor": 0.03,
+  "methodology": "Climatological tidal residual and wind streamline simulation with channel bathymetric shear.",
+  "provenance": "simulated",
+  "tuning_constants": {
+    "wind_drift_factor": 0.03,
+    "turbulent_diffusion_dh_m2_s": 2.5,
+    "integration_timestep_minutes": 15.0,
+    "particle_count": 300
+  },
+  "files": [
+    {
+      "file": "env_malacca.json",
+      "case_id": "case_1",
+      "dominant_drift": "East-Southeast (~0.35 m/s)",
+      "grid_size": "16x16"
+    },
+    {
+      "file": "env_dover.json",
+      "case_id": "case_2",
+      "dominant_drift": "North-Northeast (~0.24 m/s)",
+      "grid_size": "16x16"
+    }
+  ]
+}

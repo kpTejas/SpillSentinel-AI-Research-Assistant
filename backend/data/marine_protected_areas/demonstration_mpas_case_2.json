@@ -1,0 +1,83 @@
+{
+  "type": "FeatureCollection",
+  "case_id": "case_2",
+  "region": "Dover Strait / English Channel",
+  "data_status": "demonstration",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "DEMO-MPA-UK-01",
+        "name": "Dover to Folkestone MCZ (Demonstration)",
+        "designation": "Marine Conservation Zone (Demonstration)",
+        "data_status": "demonstration",
+        "source": "Synthesized demonstration boundary based on UK JNCC geographic reference points",
+        "retrieval_date": "2026-10-27",
+        "primary_habitats": ["Chalk Reefs", "Littoral Rock", "Subtidal Sands"],
+        "governing_body": "Natural England (Demonstration Context)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [1.280, 51.080],
+            [1.390, 51.080],
+            [1.390, 51.135],
+            [1.280, 51.135],
+            [1.280, 51.080]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "DEMO-MPA-UK-02",
+        "name": "Goodwin Sands MCZ (Demonstration)",
+        "designation": "Marine Conservation Zone (Demonstration)",
+        "data_status": "demonstration",
+        "source": "Synthesized demonstration boundary representing coastal sandbanks",
+        "retrieval_date": "2026-10-27",
+        "primary_habitats": ["Subtidal Sandbanks", "Grey Seal Haulouts", "Blue Mussel Beds"],
+        "governing_body": "Natural England (Demonstration Context)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [1.440, 51.150],
+            [1.540, 51.150],
+            [1.540, 51.240],
+            [1.440, 51.240],
+            [1.440, 51.150]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "DEMO-MPA-FR-01",
+        "name": "Bancs des Flandres Marine Corridor (Demonstration)",
+        "designation": "Special Area of Conservation (Demonstration)",
+        "data_status": "demonstration",
+        "source": "Synthesized demonstration boundary representing southeastern sandbanks",
+        "retrieval_date": "2026-10-27",
+        "primary_habitats": ["Subtidal Sandbanks", "Harbour Porpoise Nursery"],
+        "governing_body": "OFB (Demonstration Context)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [1.850, 51.000],
+            [2.100, 51.000],
+            [2.100, 51.150],
+            [1.850, 51.150],
+            [1.850, 51.000]
+          ]
+        ]
+      }
+    }
+  ]
+}
